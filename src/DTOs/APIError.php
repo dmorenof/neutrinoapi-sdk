@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * APIError
  */
-final class APIError extends \Dmorenof\SdkRuntime\DTO
+final class APIError extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'apiError',

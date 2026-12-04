@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace NeutrinoAPISDK\GetParams;
 
-final class GeocodeReverse extends \Dmorenof\SdkRuntime\DTO
+final class GeocodeReverse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'latitude',

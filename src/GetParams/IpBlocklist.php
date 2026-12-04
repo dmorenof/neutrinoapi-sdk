@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace NeutrinoAPISDK\GetParams;
 
-final class IpBlocklist extends \Dmorenof\SdkRuntime\DTO
+final class IpBlocklist extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'ip',

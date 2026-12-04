@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * UALookupResponse
  */
-final class UALookupResponse extends \Dmorenof\SdkRuntime\DTO
+final class UALookupResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'browserEngine',

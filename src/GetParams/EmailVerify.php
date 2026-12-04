@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace NeutrinoAPISDK\GetParams;
 
-final class EmailVerify extends \Dmorenof\SdkRuntime\DTO
+final class EmailVerify extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'email',

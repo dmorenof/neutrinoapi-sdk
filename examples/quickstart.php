@@ -8,7 +8,7 @@ use NeutrinoAPISDK\Configuration;
 use NeutrinoAPISDK\NeutrinoAPISDK;
 use NeutrinoAPISDK\GetParams\EmailValidate as EmailParams;
 use NeutrinoAPISDK\EmailValidate;
-use Dmorenof\SdkRuntime\Security\SecurityCredentials;
+use SDKGenerator\Runtime\Security\SecurityCredentials;
 
 $configuration = new Configuration();
 $configuration->securityCredentials = new SecurityCredentials([

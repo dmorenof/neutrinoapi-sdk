@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * Blacklist
  */
-final class Blacklist extends \Dmorenof\SdkRuntime\DTO
+final class Blacklist extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'isListed',

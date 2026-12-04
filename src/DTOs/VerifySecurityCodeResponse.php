@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * VerifySecurityCodeResponse
  */
-final class VerifySecurityCodeResponse extends \Dmorenof\SdkRuntime\DTO
+final class VerifySecurityCodeResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'verified',
