@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * EmailValidateResponse
  */
-final class EmailValidateResponse extends \Dmorenof\SdkRuntime\DTO
+final class EmailValidateResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'domain',

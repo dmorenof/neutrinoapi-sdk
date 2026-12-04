@@ -9,7 +9,7 @@ namespace NeutrinoAPISDK\DTOs;
  *
  * Map containing timezone details
  */
-final class Timezone extends \Dmorenof\SdkRuntime\DTO
+final class Timezone extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'abbr',

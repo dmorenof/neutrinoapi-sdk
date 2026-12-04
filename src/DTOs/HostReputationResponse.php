@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * HostReputationResponse
  */
-final class HostReputationResponse extends \Dmorenof\SdkRuntime\DTO
+final class HostReputationResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'host',
@@ -60,7 +60,7 @@ final class HostReputationResponse extends \Dmorenof\SdkRuntime\DTO
             'host' => is_string($value) ? $this->host = $value : parent::assignMember($name, $value),
             'is-listed' => is_bool($value) ? $this->isListed = $value : parent::assignMember($name, $value),
             'list-count' => is_int($value) ? $this->listCount = $value : parent::assignMember($name, $value),
-            'lists' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->lists = new \NeutrinoAPISDK\Collections\HostReputationResponse\ListsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \NeutrinoAPISDK\DTOs\Blacklist::class)) : parent::assignMember($name, $value),
+            'lists' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->lists = new \NeutrinoAPISDK\Collections\HostReputationResponse\ListsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \NeutrinoAPISDK\DTOs\Blacklist::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

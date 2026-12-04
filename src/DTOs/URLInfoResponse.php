@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * URLInfoResponse
  */
-final class URLInfoResponse extends \Dmorenof\SdkRuntime\DTO
+final class URLInfoResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content',

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace NeutrinoAPISDK\GetParams;
 
-final class VerifySecurityCode extends \Dmorenof\SdkRuntime\DTO
+final class VerifySecurityCode extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'securityCode',

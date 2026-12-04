@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs\IP\Blocklist;
 /**
  * IPBlocklistResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'blocklists',
@@ -177,7 +177,7 @@ final class Response extends \Dmorenof\SdkRuntime\DTO
             'is-vpn' => is_bool($value) ? $this->isVpn = $value : parent::assignMember($name, $value),
             'last-seen' => is_int($value) ? $this->lastSeen = $value : parent::assignMember($name, $value),
             'list-count' => is_int($value) ? $this->listCount = $value : parent::assignMember($name, $value),
-            'sensors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sensors = new \NeutrinoAPISDK\Collections\IP\Blocklist\Response\SensorsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \NeutrinoAPISDK\DTOs\BlocklistSensor::class)) : parent::assignMember($name, $value),
+            'sensors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->sensors = new \NeutrinoAPISDK\Collections\IP\Blocklist\Response\SensorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \NeutrinoAPISDK\DTOs\BlocklistSensor::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

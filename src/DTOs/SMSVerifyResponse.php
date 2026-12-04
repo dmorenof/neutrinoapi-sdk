@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * SMSVerifyResponse
  */
-final class SMSVerifyResponse extends \Dmorenof\SdkRuntime\DTO
+final class SMSVerifyResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'numberValid',

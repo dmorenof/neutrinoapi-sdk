@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * BrowserBotResponse
  */
-final class BrowserBotResponse extends \Dmorenof\SdkRuntime\DTO
+final class BrowserBotResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'content',

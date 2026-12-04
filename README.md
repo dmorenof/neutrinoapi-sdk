@@ -37,7 +37,7 @@ use NeutrinoAPISDK\Configuration;
 use NeutrinoAPISDK\NeutrinoAPISDK;
 use NeutrinoAPISDK\GetParams\EmailValidate as EmailParams;
 use NeutrinoAPISDK\EmailValidate;
-use Dmorenof\SdkRuntime\Security\SecurityCredentials;
+use SDKGenerator\Runtime\Security\SecurityCredentials;
 
 $configuration = new Configuration();
 $configuration->securityCredentials = new SecurityCredentials([
@@ -77,7 +77,7 @@ The same example is in [examples/quickstart.php](examples/quickstart.php). Every
 ## Handling errors
 
 ```php
-use Dmorenof\SdkRuntime\ApiException;
+use SDKGenerator\Runtime\ApiException;
 
 try {
     // ... any call from the quick start

@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * GeocodeReverseResponse
  */
-final class GeocodeReverseResponse extends \Dmorenof\SdkRuntime\DTO
+final class GeocodeReverseResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'address',

@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * ConvertResponse
  */
-final class ConvertResponse extends \Dmorenof\SdkRuntime\DTO
+final class ConvertResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'fromType',

@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * GeocodeAddressResponse
  */
-final class GeocodeAddressResponse extends \Dmorenof\SdkRuntime\DTO
+final class GeocodeAddressResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'found',
@@ -39,7 +39,7 @@ final class GeocodeAddressResponse extends \Dmorenof\SdkRuntime\DTO
     {
         match ($name) {
             'found' => is_int($value) ? $this->found = $value : parent::assignMember($name, $value),
-            'locations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->locations = new \NeutrinoAPISDK\Collections\GeocodeAddressResponse\LocationsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \NeutrinoAPISDK\DTOs\Location::class)) : parent::assignMember($name, $value),
+            'locations' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->locations = new \NeutrinoAPISDK\Collections\GeocodeAddressResponse\LocationsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \NeutrinoAPISDK\DTOs\Location::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

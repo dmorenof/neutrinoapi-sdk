@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs\Phone\Validate;
 /**
  * PhoneValidateResponse
  */
-final class Response extends \Dmorenof\SdkRuntime\DTO
+final class Response extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

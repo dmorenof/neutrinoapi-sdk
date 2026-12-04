@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * BlocklistSensor
  */
-final class BlocklistSensor extends \Dmorenof\SdkRuntime\DTO
+final class BlocklistSensor extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'blocklist',

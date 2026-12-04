@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * HLRLookupResponse
  */
-final class HLRLookupResponse extends \Dmorenof\SdkRuntime\DTO
+final class HLRLookupResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'country',

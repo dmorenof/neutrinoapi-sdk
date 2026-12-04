@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * BadWordFilterResponse
  */
-final class BadWordFilterResponse extends \Dmorenof\SdkRuntime\DTO
+final class BadWordFilterResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'badWordsList',

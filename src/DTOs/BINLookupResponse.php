@@ -7,7 +7,7 @@ namespace NeutrinoAPISDK\DTOs;
 /**
  * BINLookupResponse
  */
-final class BINLookupResponse extends \Dmorenof\SdkRuntime\DTO
+final class BINLookupResponse extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'binNumber',
